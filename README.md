@@ -1,19 +1,21 @@
 # Hi, I'm Soban Farooq
 
-I'm a Full Stack Developer working with Laravel, PHP, React, and modern web tooling.
+I'm a Full Stack Developer working with Laravel, Vue.js, React, Livewire, and modern web tooling.
 
 I build practical web applications, backend systems, APIs, dashboards, and frontend interfaces. I care about clean code, simple architecture, readable naming, and software that is easy to maintain after it ships.
 
 ## 💻 What I Work On
 
 - Laravel and PHP applications
-- React and JavaScript frontends
+- Vue.js and React frontends
+- Livewire and TALL stack applications
+- React Native mobile layers
 - REST APIs and integrations
 - Admin panels and dashboards
 - Database-backed business tools
 - Bug fixing and refactoring
 - Feature development in existing codebases
-- Open-source contributions and experiments
+- Laravel packages, Livewire components, and open-source experiments
 
 ## 🧩 How I Think About Code
 
@@ -24,16 +26,18 @@ I care about predictable behavior, clear structure, and code that another develo
 ## 🛠️ Tech Stack
 
 ```txt
-Backend:   PHP, Laravel, Node.js
-Frontend:  React, JavaScript, HTML, CSS
-Database:  MySQL, PostgreSQL
-Tools:     Git, GitHub, REST APIs
+Backend:    PHP, Laravel
+Frontend:   Vue.js, React, Tailwind CSS
+TALL Stack: Laravel, Livewire, Alpine.js, Tailwind CSS
+Mobile:     React Native
+Modern Web: Next.js, Supabase
+Tools:      Git, GitHub, REST APIs
 ```
 
 ## 🚀 Current Focus
 
-- Building better Laravel applications
-- Improving API and database design
-- Writing cleaner React interfaces
+- Building better Laravel and Livewire applications
+- Improving API and backend architecture
+- Writing cleaner Vue.js and React interfaces
 - Creating polished, maintainable web projects
-- Learning from open-source codebases
+- Building useful Laravel packages and open-source tools
